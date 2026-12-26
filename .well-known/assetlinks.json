@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.pmourya46_hub.twa",
+    "sha256_cert_fingerprints": ["01:F7:4E:61:32:97:9E:4A:17:47:B2:97:5E:E4:34:B1:7C:F3:30:00:0D:D4:2E:EF:C2:F3:D4:73:62:41:4C:8D"]
+  }
+}]
